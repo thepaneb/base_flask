@@ -16,7 +16,7 @@ dependencies = [
     "marshmallow==4.4.0",
     "prometheus-client==0.26.0",
     "psycopg[binary]==3.3.9",
-    "redis==8.1.0",
+    "redis==8.2.0",
     "tzdata==2026.6",
 ]
 
