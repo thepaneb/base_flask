@@ -48,3 +48,11 @@
 - Nova rota: cobrir em `tests/test_routes.py` (fixture `client`) e rodar `uv run --group dev pytest -v`.
 - Não commite `.venv/`, `__pycache__/`, `*.pyc` (já no `.gitignore`).
 - Debug (`FLASK_DEBUG=1`, launch.json) só local; nunca force `debug=True` no código.
+
+<!-- paneb-editorial:begin -->
+## Editorial, brand and publications
+
+The public narrative of this project is owned by [`paneb-editorial`](https://github.com/thepaneb/paneb-editorial). See [`EDITORIAL.md`](EDITORIAL.md) for the approved positioning, canonical links and the stop rule.
+
+Do not create or edit landing pages, social posts, press kits, OG images or publication automation here. Technical docs and code remain owned by this project.
+<!-- paneb-editorial:end -->
