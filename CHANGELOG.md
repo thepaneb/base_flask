@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/thepaneb/base_flask/compare/v0.1.0...v0.1.1) (2026-12-06)
+
+
+### Documentation
+
+* **editorial:** centralize ownership in paneb-editorial ([d1f847d](https://github.com/thepaneb/base_flask/commit/d1f847d2cd217e01aaca41b33e8cbf7ab0fd6b06))
+
 ## 0.1.0 (2026-11-11)
 
 

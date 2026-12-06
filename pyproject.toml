@@ -1,6 +1,6 @@
 [project]
 name = "base-flask"
-version = "0.1.0"
+version = "0.1.1"
 description = "Base Flask Project"
 requires-python = ">=3.15"
 dependencies = [
